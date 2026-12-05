@@ -1,0 +1,12 @@
+{
+  "name": "youtube-seo",
+  "displayName": "YouTube SEO",
+  "version": "1.0.0",
+  "description": "All-in-one YouTube SEO skills: keyword research, metadata & title optimisation, thumbnails, audits, competitor intel, scripts and a live vidIQ data layer. Curated by Rumel Ahmed.",
+  "author": { "name": "Rumel Ahmed", "url": "https://github.com/mrrajrumel" },
+  "homepage": "https://github.com/mrrajrumel/YouTube-SEO",
+  "repository": "https://github.com/mrrajrumel/YouTube-SEO",
+  "license": "MIT",
+  "icon": ".claude-plugin/icon.png",
+  "keywords": ["youtube", "seo", "vidiq", "keywords", "thumbnail", "creator", "agent-skills"]
+}

@@ -1,0 +1,75 @@
+{
+ "collection": "youtube-seo",
+ "repository": "https://github.com/mrrajrumel/YouTube-SEO",
+ "curator": "Rumel Ahmed",
+ "format": "Agent Skills (SKILL.md), https://agentskills.io",
+ "count": 11,
+ "skills": [
+  {
+   "name": "youtube-seo",
+   "path": "skills/youtube-seo",
+   "description": "All-in-one YouTube SEO orchestrator. Routes to specialised skills for keyword research, metadata optimisation, thumbnails, audits, competitor intel, scripting and more \u2014 and uses live vidIQ data when connected. Use for \"YouTube SEO\", \"optimize my video\", \"rank my video\", \"channel audit\", \"YouTube keywords\", or any YouTube URL.",
+   "source": "Rumel Ahmed (MIT)"
+  },
+  {
+   "name": "youtube-vidiq",
+   "path": "skills/youtube-vidiq",
+   "description": "Live YouTube SEO data and generation via the vidIQ MCP \u2014 keyword research with real volume/competition, title and thumbnail scoring and generation, competitor and outlier discovery, channel audit, trending topics and video ideas. Use when a vidIQ connection is available and you need real numbers, not estimates.",
+   "source": "Rumel Ahmed (MIT)"
+  },
+  {
+   "name": "youtube-seo-keywords",
+   "path": "skills/youtube-seo-keywords",
+   "description": "Advanced YouTube keyword and topic research with search-intent classification, Knowledge Graph entity coverage, seasonality curves, refined difficulty scoring, and topic-cluster planning for topical authority. Use when user says \"YouTube keywords\", \"what should I make a video about\", \"keyword research\", or \"YouTube topic ideas\".",
+   "source": "Deeploy (MIT)"
+  },
+  {
+   "name": "youtube-seo-optimize",
+   "path": "skills/youtube-seo-optimize",
+   "description": "Advanced YouTube metadata optimizer. Generates Browse-primary and Search-primary title variants, entity-rich descriptions, tags, chapters with Key Moments schema, 15-second hook script, translated metadata for top markets, pinned comment, and end-screen plan. Use when user says \"optimize my video\", \"rewrite my title\", \"write YouTube description\", \"generate tags\", or provides raw video info asking for metadata.",
+   "source": "Deeploy (MIT)"
+  },
+  {
+   "name": "youtube-seo-thumbnail",
+   "path": "skills/youtube-seo-thumbnail",
+   "description": "Advanced thumbnail CTR analysis using computer vision, face/emotion detection, CLIP-embedding SERP similarity, Gestalt composition rules, and YouTube native Test & Compare planning. Use when user says \"thumbnail review\", \"improve CTR\", \"thumbnail design\", or provides a thumbnail image/URL.",
+   "source": "Deeploy (MIT)"
+  },
+  {
+   "name": "youtube-seo-video",
+   "path": "skills/youtube-seo-video",
+   "description": "Advanced single-video SEO analysis covering retention curve diagnosis, intro hook strength, APV vs niche benchmark, entity/semantic coverage, title/description/tags, chapters with Key Moments schema, thumbnail, captions, audio loudness, end-screens, and engagement signals. Use when user says \"analyze this video\", \"why isn't my video ranking\", or provides a single video URL.",
+   "source": "Deeploy (MIT)"
+  },
+  {
+   "name": "youtube-seo-audit",
+   "path": "skills/youtube-seo-audit",
+   "description": "Advanced full YouTube channel audit with parallel sub-skill delegation. Analyzes topical authority, channel-level retention patterns, traffic- source mix, upload velocity consistency, playlist session chains, and sub-skill breakdowns. Generates health score and prioritized action plan. Use when user says \"YouTube audit\", \"audit my channel\", \"full YouTube check\", or provides a channel URL.",
+   "source": "Deeploy (MIT)"
+  },
+  {
+   "name": "youtube-seo-channel",
+   "path": "skills/youtube-seo-channel",
+   "description": "Advanced channel-level YouTube SEO: identity, about, channel keywords, topical authority, playlist session chains, bingeable series structure, channel trailer, community tab strategy, translated metadata, and premiere/upload cadence planning. Use when user says \"channel branding\", \"YouTube about page\", \"playlists\", \"channel trailer\", or \"optimize my channel\".",
+   "source": "Deeploy (MIT)"
+  },
+  {
+   "name": "youtube-seo-competitor",
+   "path": "skills/youtube-seo-competitor",
+   "description": "Advanced YouTube competitor intelligence. Detects direct competitors, extracts winning title/thumbnail/hook patterns from transcripts, infers retention strategies from pacing, correlates posting cadence with performance, and identifies format-market-fit gaps. Use when user says \"YouTube competitor analysis\", \"what are [channel] doing\", \"competing videos\", or \"find my competitors on YouTube\".",
+   "source": "Deeploy (MIT)"
+  },
+  {
+   "name": "youtube-creator",
+   "path": "skills/youtube-creator",
+   "description": "The ultimate YouTube creator skill. Covers channel audits, video SEO, retention-engineered scripts, hook writing, thumbnail briefs, content strategy, content calendars, Shorts optimisation, analytics interpretation, monetisation planning, competitor research, cross-platform repurposing, upload metadata packages, and data-driven video idea generation. Triggers on: \"youtube\", \"channel\", \"video\", \"views\", \"subscribers\", \"watch time\", \"shorts\", \"thumbnail\", \"CTR\", \"retention\", \"monetize\", \"script\", \"hook\", \"upload\", \"youtube audit\", \"video ideas\", \"content calendar\", \"competitor analysis\", \"repurpose video\", \"youtube seo\", \"youtube strategy\", \"youtube analytics\".",
+   "source": "Daniel Agrici (MIT)"
+  },
+  {
+   "name": "youtube-data",
+   "path": "skills/youtube-data",
+   "description": "\"Use when structured YouTube data is needed: pasted video/channel/playlist links, transcripts for analysis, video metadata, channel upload history, search results, or playlist contents \u2014 without Google API quotas or OAuth. Triggers on YouTube URLs, creator names, topic research, or any request needing YouTube content, even if not mentioned explicitly. Not for uploads, account management, or written-source-only research.\"",
+   "source": "TranscriptAPI (MIT)"
+  }
+ ]
+}

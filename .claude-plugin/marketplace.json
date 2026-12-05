@@ -1,0 +1,6 @@
+{
+  "name": "rumel-youtube-seo",
+  "owner": { "name": "Rumel Ahmed", "url": "https://github.com/mrrajrumel" },
+  "description": "All-in-one YouTube SEO skills for creators, curated by Rumel Ahmed: keywords, metadata, thumbnails, audits, competitor intel and a live vidIQ layer.",
+  "plugins": [ { "name": "youtube-seo", "source": "./" } ]
+}
