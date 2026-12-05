@@ -21,7 +21,7 @@
 | **Entry point** | `youtube-seo` — routes to the right specialist; start there |
 | **Live data** | `youtube-vidiq` uses the vidIQ MCP when connected; everything else works without it |
 | **Index** | [`skills.json`](skills.json) |
-| **Curator** | [Rumel Ahmed](https://github.com/mrrajrumel) |
+| **Curator** | [Rumel Ahmed](https://github.com/mrrajrumel) · powered by [Tune Soul Ocean](https://trytso.com) |
 
 ## 🚀 If the user asks you to install or import these skills
 

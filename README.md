@@ -15,6 +15,8 @@ Keyword research · title &amp; metadata optimisation · thumbnails · audits ·
 
 Works with&nbsp; **Claude** · **ChatGPT &amp; Codex** · **Gemini CLI** · **Antigravity** · **GitHub Copilot** · **Cursor** · **VS Code**
 
+**Powered by [Tune Soul Ocean](https://trytso.com)**
+
 [**Quick start**](#-quick-start)&nbsp; · &nbsp;[**Install**](#-install)&nbsp; · &nbsp;[**The skills**](#-the-skills)&nbsp; · &nbsp;[**vidIQ**](#-live-data-with-vidiq)&nbsp; · &nbsp;[**Connect**](#-about-the-author)
 
 </div>
@@ -126,7 +128,7 @@ Connect vidIQ in your AI tool's connector settings and authorise your channel. W
 
 ## 🙏 Credits & licences
 
-Curated, assembled and maintained by **[Rumel Ahmed](https://github.com/mrrajrumel)** · MIT. The `youtube-seo` and `youtube-vidiq` skills are written for this collection; the others are imported from open-source MIT projects whose authors are credited in [`NOTICE.md`](NOTICE.md) as their licences require. Each skill carries its own `LICENSE`.
+Curated, assembled and maintained by **[Rumel Ahmed](https://github.com/mrrajrumel)**, powered by **[Tune Soul Ocean](https://trytso.com)** · MIT. The `youtube-seo` and `youtube-vidiq` skills are written for this collection; the others are imported from open-source MIT projects whose authors are credited in [`NOTICE.md`](NOTICE.md) as their licences require. Each skill carries its own `LICENSE`.
 
 ## 👋 About the author
 
@@ -158,5 +160,5 @@ Curated, assembled and maintained by **[Rumel Ahmed](https://github.com/mrrajrum
 ---
 
 <div align="center">
-<sub>Made with care by Rumel Ahmed · collection MIT · imported skills © their authors (see NOTICE.md)</sub>
+<sub>Made with care by Rumel Ahmed · powered by <a href="https://trytso.com">Tune Soul Ocean</a> · collection MIT</sub>
 </div>

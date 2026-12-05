@@ -52,6 +52,7 @@ if [ -t 1 ] && [ -z "${YTSEO_QUIET:-}" ]; then
   │  Tip: connect vidIQ for live keyword/title/thumbnail data.       │
   │  If these help your channel, please star the repo:               │
   │  https://github.com/mrrajrumel/YouTube-SEO                       │
+  │  Powered by Tune Soul Ocean · trytso.com                        │
   └──────────────────────────────────────────────────────────────────┘
 
 MSG
