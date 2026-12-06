@@ -32,6 +32,14 @@ Then ask your AI — *"Optimise the SEO for this video: &lt;url&gt;"* or *"Find 
 > [!TIP]
 > **Useful? Give it a ⭐** — it helps other creators find it. [Star the repo →](https://github.com/mrrajrumel/YouTube-SEO/stargazers)
 
+## 🎬 Watch the tutorial
+
+A ~40-second walkthrough: install → just ask → live keyword research → title + vidIQ SEO score → thumbnail check → channel audit.
+
+https://github.com/mrrajrumel/YouTube-SEO/raw/main/media/youtube-seo-tutorial-reel.mp4
+
+> If the player doesn't load, [download / watch the tutorial Reel here](media/youtube-seo-tutorial-reel.mp4). _Powered by [Tune Soul Ocean](https://trytso.com)._
+
 ## 📦 Install
 
 Every skill uses the open **[Agent Skills](https://agentskills.io/specification)** format (a folder with a `SKILL.md`), so the same files work in every tool below. AI assistants: see **[AGENTS.md](AGENTS.md)**.
